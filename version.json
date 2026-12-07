@@ -5,12 +5,12 @@
   "version_code": 100,
   "release_date": "2026-12-07",
   "pkg_name": "UP0001-CCLE00001_00-0000000000000000.pkg",
-  "pkg_url": "https://github.com/SEU_USUARIO/SEU_REPOSITORIO/releases/latest/download/UP0001-CCLE00001_00-0000000000000000.pkg",
+  "pkg_url": "https://github.com/darekus/cclesteps3/releases/latest/download/celeste-classic-ps3.pkg",
   "changelog": [
     "Lançamento inicial (v1.0.0) para PlayStation 3.",
     "Modo Co-op Local para 2 jogadores.",
     "Customização de personagens e sistema de troféus locais.",
-    "Filtros CRT e suporte a DualShock 3 / DualShock 4."
+    "Suporte a DualShock 3 / DualShock 4."
   ],
   "mandatory": false
 }
