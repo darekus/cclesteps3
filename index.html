@@ -1,220 +1,164 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Celeste Classic — PS3 Edition</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <style>
-    :root {
-      --bg: #050508;
-      --card: rgba(20, 20, 32, 0.72);
-      --border: rgba(255, 255, 255, 0.09);
-      --pink: rgb(255, 20, 147);
-      --purple: rgb(138, 43, 226);
-      --text: #f2f2f7;
-      --muted: #9ca3af;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background: radial-gradient(circle at 20% 10%, rgba(255, 20, 147, 0.14), transparent 40%),
-                  radial-gradient(circle at 80% 85%, rgba(138, 43, 226, 0.18), transparent 45%),
-                  var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 2rem 1rem 4rem;
-    }
-    .container { max-width: 860px; width: 100%; }
-    header {
-      text-align: center;
-      padding: 2.5rem 1.5rem;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      backdrop-filter: blur(14px);
-      margin-bottom: 1.5rem;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
-    }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      font-family: monospace;
-      font-size: 0.82rem;
-      padding: 0.35rem 0.85rem;
-      border-radius: 999px;
-      background: rgba(255, 20, 147, 0.15);
-      border: 1px solid rgba(255, 20, 147, 0.4);
-      color: #ff69b4;
-      margin-bottom: 1rem;
-    }
-    h1 {
-      font-size: clamp(2rem, 5vw, 3rem);
-      font-weight: 800;
-      background: linear-gradient(90deg, var(--pink), var(--purple));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      margin-bottom: 0.75rem;
-    }
-    .subtitle {
-      color: var(--muted);
-      font-size: 1.05rem;
-      max-width: 600px;
-      margin: 0 auto 1.75rem;
-      line-height: 1.55;
-    }
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.85rem;
-      justify-content: center;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.6rem;
-      padding: 0.85rem 1.5rem;
-      border-radius: 12px;
-      font-weight: 600;
-      text-decoration: none;
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
-    }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--pink), var(--purple));
-      color: #fff;
-      box-shadow: 0 8px 25px rgba(255, 20, 147, 0.32);
-    }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(138, 43, 226, 0.45); }
-    .btn-secondary {
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-    .btn-secondary:hover { transform: translateY(-2px); background: rgba(255, 255, 255, 0.11); }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1rem;
-      margin-bottom: 1.5rem;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1.35rem;
-      backdrop-filter: blur(12px);
-    }
-    .card i.icon {
-      font-size: 1.3rem;
-      background: linear-gradient(135deg, var(--pink), var(--purple));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      margin-bottom: 0.65rem;
-      display: inline-block;
-    }
-    .card h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
-    .card p { color: var(--muted); font-size: 0.92rem; line-height: 1.5; }
-    .changelog {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1.5rem;
-      font-family: monospace;
-    }
-    .changelog h2 {
-      font-family: sans-serif;
-      font-size: 1.15rem;
-      margin-bottom: 0.85rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .changelog ul { list-style: none; color: #d1d5db; font-size: 0.9rem; line-height: 1.75; }
-    .changelog li::before { content: "> "; color: #ff1493; font-weight: bold; }
-    footer {
-      margin-top: 2.5rem;
-      color: var(--muted);
-      font-size: 0.85rem;
-      text-align: center;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090711">
+<title>Celeste Classic — PS3 Edition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{color-scheme:dark;--a:#ff48b6;--b:#a477ff;--c:#e7d9ff;--t:#f8f5ff;--m:#a7a0b7;--g:rgba(255,255,255,.055);--l:rgba(255,255,255,.105);--blur:blur(24px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{min-height:100vh;overflow-x:hidden;background:#080710;color:var(--t);font-family:Inter,sans-serif}
+body:before,body:after{content:"";position:fixed;z-index:-2;width:600px;height:600px;border-radius:50%;filter:blur(130px);opacity:.17;pointer-events:none}
+body:before{background:#d52b9c;top:-300px;left:-240px;animation:drift 15s infinite alternate}
+body:after{background:#713bff;right:-300px;bottom:-350px;animation:drift 18s infinite alternate-reverse}
+@keyframes drift{to{transform:translate(130px,100px) scale(1.2)}}
+@keyframes enter{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes shine{to{background-position:200% center}}
+@keyframes float{50%{transform:translateY(-7px)}}
+@keyframes pulse{50%{opacity:.45;box-shadow:0 0 4px var(--a)}}
+::selection{background:#bd5be8;color:white}
+a{color:inherit;text-decoration:none}
+button,a{-webkit-tap-highlight-color:transparent}
+.w{width:min(1040px,calc(100% - 40px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.055)}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Space Grotesk";font-weight:700;letter-spacing:.4px}
+.brand i{font-size:21px;color:#d7baff}
+.brand small{display:block;color:var(--m);font:500 10px Inter;letter-spacing:2px;margin-top:3px}
+.nstatus{font-size:11px;color:#c9b8e5;display:flex;align-items:center;gap:9px;padding:9px 14px;border:1px solid var(--l);border-radius:30px;background:var(--g);backdrop-filter:var(--blur)}
+.nstatus i{color:#a8ffca;font-size:8px;animation:pulse 2s infinite}
+main{padding:72px 0 50px}
+.hero{position:relative;text-align:center;padding:65px 35px 55px;border:1px solid var(--l);border-radius:30px;background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.018));backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);box-shadow:0 30px 100px #0006,inset 0 1px rgba(255,255,255,.13);overflow:hidden;animation:enter .8s both}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% -10%,rgba(208,126,255,.17),transparent 65%);pointer-events:none}
+.hero:after{content:"";position:absolute;top:0;left:-100%;height:1px;width:100%;background:linear-gradient(90deg,transparent,#fff,transparent);animation:sweep 8s infinite}
+@keyframes sweep{40%,100%{left:100%}}
+.eyebrow{position:relative;display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(214,157,255,.25);background:rgba(175,106,255,.09);padding:9px 15px;border-radius:30px;color:#e2caff;font-size:10px;font-weight:700;letter-spacing:1.5px}
+.eyebrow i{font-size:13px}
+h1{position:relative;font:800 clamp(37px,7vw,70px)/1.08 "Space Grotesk";letter-spacing:-3px;margin:27px 0 16px;background:linear-gradient(100deg,#fff 15%,#f4c5ff 43%,#b99aff 65%,#fff 90%);background-size:200%;background-clip:text;-webkit-background-clip:text;color:transparent;animation:shine 9s linear infinite}
+.desc{position:relative;max-width:650px;margin:auto;color:#b6afc5;font-size:14px;line-height:1.9}
+.actions{position:relative;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{min-height:49px;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:0 23px;border-radius:14px;font-size:12px;font-weight:700;transition:.25s;border:1px solid transparent}
+.btn:hover{transform:translateY(-3px)}
+.primary{background:linear-gradient(120deg,#ed43a8,#8850ed);box-shadow:0 8px 30px #b13bd34a;color:white}
+.primary:hover{box-shadow:0 12px 38px #b13bd37a}
+.secondary{background:rgba(255,255,255,.055);border-color:var(--l);backdrop-filter:blur(12px)}
+.secondary:hover{background:rgba(255,255,255,.11)}
+.meta{display:flex;justify-content:center;gap:25px;margin-top:29px;color:#898398;font-size:10px;flex-wrap:wrap}
+.meta span{display:flex;align-items:center;gap:7px}
+.meta i{color:#d5b5ff}
+.section-head{display:flex;align-items:end;justify-content:space-between;margin:42px 2px 17px}
+.section-head h2{font:700 20px "Space Grotesk"}
+.section-head p{font-size:11px;color:var(--m);margin-top:6px}
+.section-head>span{font-size:10px;color:#c7b4e9;border:1px solid var(--l);padding:7px 11px;border-radius:30px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.tile{position:relative;min-width:0;padding:23px 19px;border-radius:20px;border:1px solid var(--l);background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));backdrop-filter:blur(18px);transition:transform .3s,border-color .3s,background .3s;animation:enter .7s both}
+.tile:nth-child(2){animation-delay:.08s}.tile:nth-child(3){animation-delay:.16s}.tile:nth-child(4){animation-delay:.24s}
+.tile:hover{transform:translateY(-6px);border-color:#bd87ed80;background:rgba(255,255,255,.085)}
+.ic{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(140deg,#f24aa826,#985aff30);border:1px solid #cf8cff30;color:#e2baff;font-size:17px;margin-bottom:19px}
+.tile h3{font-size:13px;margin-bottom:9px}
+.tile p{font-size:11px;line-height:1.8;color:var(--m)}
+.release{margin-top:16px;padding:25px;border-radius:21px;border:1px solid var(--l);background:linear-gradient(145deg,rgba(255,255,255,.065),rgba(255,255,255,.02));backdrop-filter:var(--blur);animation:enter .8s .2s both}
+.release-head{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:22px}
+.release-title{display:flex;align-items:center;gap:12px}
+.release-title .ic{margin:0;width:38px;height:38px}
+.release-title h2{font:700 15px "Space Grotesk"}
+.release-title p{font-size:10px;color:var(--m);margin-top:4px}
+.version{font:600 10px "Space Grotesk";color:#d8bdff;background:#a16aff17;border:1px solid #b38aff38;border-radius:9px;padding:8px 11px}
+#changelog-list{list-style:none;display:grid;gap:13px}
+#changelog-list li{display:flex;align-items:flex-start;gap:12px;color:#c1bacd;font-size:11px;line-height:1.7}
+#changelog-list li:before{content:"";width:6px;height:6px;flex-shrink:0;margin-top:6px;border-radius:50%;background:#d18bff;box-shadow:0 0 12px #d18bff}
+.install{margin-top:15px;padding:20px;border-radius:18px;background:rgba(156,104,255,.065);border:1px solid rgba(185,143,255,.13)}
+.install h3{font-size:12px;display:flex;align-items:center;gap:9px;margin-bottom:9px}
+.install h3 i{color:#d5a5ff}
+.install p{font-size:11px;line-height:1.8;color:var(--m)}
+footer{padding:30px 0 35px;text-align:center;color:#777184;font-size:10px}
+footer strong{color:#c6a3f5;font-weight:600}
+footer .line{width:35px;height:2px;margin:0 auto 17px;border-radius:3px;background:linear-gradient(90deg,var(--a),var(--b))}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){
+.w{width:calc(100% - 28px)}
+nav{height:65px}
+main{padding:32px 0 35px}
+.hero{padding:45px 19px 35px;border-radius:23px}
+h1{font-size:clamp(35px,10vw,49px);letter-spacing:-2px;margin-top:23px}
+.desc{font-size:12px;line-height:1.85}
+.eyebrow{font-size:9px;padding:8px 12px;letter-spacing:1px}
+.actions{flex-direction:column}
+.btn{width:100%;min-height:49px}
+.meta{gap:13px;font-size:9px}
+.section-head{margin-top:32px}
+.section-head h2{font-size:17px}
+.section-head>span{font-size:9px}
+.grid{gap:10px}
+.tile{padding:17px 14px;border-radius:17px}
+.tile h3{font-size:12px}
+.tile p{font-size:10px}
+.ic{width:37px;height:37px;margin-bottom:15px;font-size:15px}
+.release{padding:19px 16px}
+.release-title h2{font-size:13px}
+.release-head{margin-bottom:18px}
+.nstatus{font-size:9px;padding:8px 10px}
+.brand{font-size:13px}
+}
+@media(max-width:350px){.grid{grid-template-columns:1fr}.meta{flex-direction:column;align-items:center}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="badge"><i class="fa-brands fa-playstation"></i> TITLE ID: CCLE00001 • PS3 HOMEBREW</div>
-      <h1>Celeste Classic PS3</h1>
-      <p class="subtitle">
-        Port nativo em C &amp; SDL (PSL1GHT) do clássico de escalada para PlayStation 3, equipado com Co-op Local, Troféus Internos, Customização e Filtros CRT.
-      </p>
-      <div class="actions">
-        <a id="download-btn" href="https://github.com" class="btn btn-primary">
-          <i class="fa-solid fa-download"></i> Baixar PKG (<span id="ver-label">v1.0.0</span>)
-        </a>
-        <a href="#instalacao" class="btn btn-secondary">
-          <i class="fa-solid fa-book"></i> Como Instalar
-        </a>
-      </div>
-    </header>
-
-    <section class="grid">
-      <div class="card">
-        <i class="fa-solid fa-users icon"></i>
-        <h3>Co-op Local</h3>
-        <p>Escale a montanha com 2 jogadores simultâneos usando controles DualShock 3 ou DualShock 4.</p>
-      </div>
-      <div class="card">
-        <i class="fa-solid fa-trophy icon"></i>
-        <h3>Troféus Locais</h3>
-        <p>Sistema integrado de conquistas internas para desbloquear desafios, speedruns e morangos.</p>
-      </div>
-      <div class="card">
-        <i class="fa-solid fa-palette icon"></i>
-        <h3>Customização &amp; CRT</h3>
-        <p>Altere o visual do personagem e ative filtros retrô de scanlines em 60 FPS nativos.</p>
-      </div>
-      <div class="card">
-        <i class="fa-solid fa-rotate icon"></i>
-        <h3>Auto-Update Ready</h3>
-        <p>Sincronizado diretamente com o arquivo <code>version.json</code> deste repositório.</p>
-      </div>
-    </section>
-
-    <section class="changelog" id="instalacao">
-      <h2><i class="fa-solid fa-terminal"></i> Notas da Versão (<span id="ver-notes">1.0.0</span>)</h2>
-      <ul id="changelog-list">
-        <li>Lançamento inicial (v1.0.0) para PlayStation 3 (HEN / CFW).</li>
-        <li>Suporte a Co-op Local, customização de personagem e troféus locais.</li>
-        <li>Instale via Package Manager colocando o PKG na raiz de um USB FAT32 ou em /dev_hdd0/packages/.</li>
-      </ul>
-    </section>
-
-    <footer>
-      Desenvolvido por <strong>Darkz1to</strong> • PlayStation 3 Homebrew
-    </footer>
-  </div>
-
-  <script>
-    fetch('./version.json')
-      .then(r => r.json())
-      .then(data => {
-        if (data.version) {
-          document.getElementById('ver-label').textContent = 'v' + data.version;
-          document.getElementById('ver-notes').textContent = data.version;
-        }
-        if (data.pkg_url && !data.pkg_url.includes('SEU_USUARIO')) {
-          document.getElementById('download-btn').href = data.pkg_url;
-        }
-        if (Array.isArray(data.changelog)) {
-          const ul = document.getElementById('changelog-list');
-          ul.innerHTML = data.changelog.map(item => `<li>${item}</li>`).join('');
-        }
-      })
-      .catch(() => {});
-  </script>
+<div class="w">
+<nav>
+<div class="brand"><i class="fa-brands fa-playstation"></i><div>CELESTE CLASSIC<small>PLAYSTATION 3 EDITION</small></div></div>
+<div class="nstatus"><i class="fa-solid fa-circle"></i> HOMEBREW PROJECT</div>
+</nav>
+<main>
+<header class="hero">
+<div class="eyebrow"><i class="fa-solid fa-gamepad"></i> TITLE ID: CCLE00001 <span>•</span> PS3 HOMEBREW</div>
+<h1>Celeste Classic</h1>
+<p class="desc">Uma nova experiência de escalada no PlayStation 3. Port nativo em C e SDL com co-op local, troféus internos, customização e filtros CRT.</p>
+<div class="actions">
+<a id="download-btn" href="https://github.com" class="btn primary"><i class="fa-solid fa-download"></i> BAIXAR PKG <span id="ver-label">v1.0.0</span></a>
+<a href="#instalacao" class="btn secondary"><i class="fa-solid fa-arrow-down"></i> GUIA DE INSTALAÇÃO</a>
+</div>
+<div class="meta">
+<span><i class="fa-solid fa-code"></i> C / SDL / PSL1GHT</span>
+<span><i class="fa-solid fa-tv"></i> PlayStation 3</span>
+<span><i class="fa-solid fa-gauge-high"></i> 60 FPS</span>
+</div>
+</header>
+<div class="section-head"><div><h2>Recursos do projeto</h2><p>Uma experiência construída para o console.</p></div><span>04 FEATURES</span></div>
+<section class="grid">
+<article class="tile"><div class="ic"><i class="fa-solid fa-users"></i></div><h3>Co-op Local</h3><p>Escale a montanha com dois jogadores simultâneos usando controles DualShock 3 ou DualShock 4.</p></article>
+<article class="tile"><div class="ic"><i class="fa-solid fa-trophy"></i></div><h3>Troféus Locais</h3><p>Conquistas internas, desafios especiais, speedruns e colecionáveis para desbloquear.</p></article>
+<article class="tile"><div class="ic"><i class="fa-solid fa-sliders"></i></div><h3>Personalização</h3><p>Altere o visual do personagem e configure filtros retrô com efeito CRT.</p></article>
+<article class="tile"><div class="ic"><i class="fa-solid fa-arrows-rotate"></i></div><h3>Auto Update</h3><p>Verificação de versão e notas de atualização sincronizadas pelo version.json.</p></article>
+</section>
+<section class="release" id="instalacao">
+<div class="release-head">
+<div class="release-title"><div class="ic"><i class="fa-solid fa-code-branch"></i></div><div><h2>Atualizações</h2><p>Histórico de desenvolvimento</p></div></div>
+<span class="version">VERSION <span id="ver-notes">1.0.0</span></span>
+</div>
+<ul id="changelog-list">
+<li>Lançamento inicial para PlayStation 3 (HEN / CFW).</li>
+<li>Suporte a Co-op Local, customização e troféus internos.</li>
+<li>Instalação via Package Manager com PKG em USB FAT32 ou /dev_hdd0/packages/.</li>
+</ul>
+<div class="install">
+<h3><i class="fa-solid fa-circle-info"></i> Como instalar</h3>
+<p>Transfira o arquivo PKG para um dispositivo USB formatado em FAT32 ou para a pasta /dev_hdd0/packages/. No console, abra o Package Manager, selecione a origem do arquivo e conclua a instalação.</p>
+</div>
+</section>
+</main>
+<footer><div class="line"></div>DESENVOLVIDO POR <strong>Darkz1to</strong> <span>·</span> PLAYSTATION 3 HOMEBREW</footer>
+</div>
+<script>
+(()=>{const $=s=>document.querySelector(s),v=$('#ver-label'),n=$('#ver-notes'),b=$('#download-btn'),l=$('#changelog-list');fetch('./version.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(d.version){v.textContent='v'+d.version;n.textContent=d.version}if(typeof d.pkg_url==='string'&&d.pkg_url&&!d.pkg_url.includes('SEU_USUARIO'))b.href=d.pkg_url;if(Array.isArray(d.changelog)){const f=document.createDocumentFragment();d.changelog.forEach(x=>{const e=document.createElement('li');e.textContent=String(x);f.append(e)});l.replaceChildren(f)}}).catch(()=>{});})();
+</script>
 </body>
 </html>
+```
