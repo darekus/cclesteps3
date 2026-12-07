@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "version_code": 100,
   "release_date": "2026-12-07",
-  "pkg_name": "UP0001-CCLE00001_00-0000000000000000.pkg",
+  "pkg_name": "celeste-classic-ps3.pkg",
   "pkg_url": "https://github.com/darekus/cclesteps3/releases/latest/download/celeste-classic-ps3.pkg",
   "changelog": [
     "Lançamento inicial (v1.0.0) para PlayStation 3.",
