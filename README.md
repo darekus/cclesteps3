@@ -27,7 +27,6 @@ Escale os 30 níveis desafiadores da montanha, colete todos os morangos ocultos 
 * 👥 **Modo Co-op Local:** Jogue com 2 controles simultaneamente na mesma tela.
 * 🎨 **Personalização de Personagem:** Troque cores, estilos e visuais diretamente no jogo.
 * 🏆 **Sistema de Troféus Locais:** Desbloqueie conquistas internas por tempo, morangos coletados e desafios concluídos.
-* 📺 **Filtros Visuais (CRT / Scanlines):** Alterne entre o visual pixel-art nítido ou o efeito retrô de TV de tubo.
 * 🌐 **Suporte a Multiplayer / Relay em Rede:** Conecte-se e compartilhe partidas.
 * 🔄 **Verificador de Atualizações Integrado:** Sistema pronto para buscar novas versões diretamente deste repositório.
 
@@ -52,20 +51,6 @@ Escale os 30 níveis desafiadores da montanha, colete todos os morangos ocultos 
 3. No PS3 (com **HEN** ou **CFW** ativado), vá até **Package Manager → Install Package Files**.
 4. Selecione o pacote **`UP0001-CCLE00001_00-0000000000000000.pkg`** e instale.
 5. Inicie o jogo diretamente pela **XMB**!
-
----
-
-## 🔄 Como funciona o Sistema de Atualização (Para o Desenvolvedor)
-
-Este repositório já está configurado com os arquivos necessários para checagem de versão e página web:
-
-* **`version.json`** e **`version.txt`**: Contêm os metadados da versão atual (`1.0.0`), changelog e o link direto do `.pkg` na Release do GitHub.
-* **`index.html`**: Página inicial estilizada que transforma este repositório em um site oficial via **GitHub Pages**.
-
-### Passo a passo para publicar uma nova versão:
-1. Vá na aba **Releases → Draft a new release** no GitHub.
-2. Crie uma tag (ex: `v1.0.1`), anexe o seu novo arquivo `.pkg` e publique.
-3. Edite o arquivo `version.json` aqui no repositório atualizando o campo `"version"` e a `"pkg_url"` com o link do novo `.pkg` da Release.
 
 ---
 
