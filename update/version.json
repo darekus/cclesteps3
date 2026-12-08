@@ -8,7 +8,8 @@
   "pkg_url": "https://github.com/darekus/cclesteps3/releases/latest/download/celeste-classic-ps3.pkg",
   "changelog": [
     "Conexão direta com o repositório oficial.",
-    "Correções no modo coperativo."
+    "Correções no modo coperativo.",
+    "contador de fps integrado."
   ],
   "mandatory": false
 }
