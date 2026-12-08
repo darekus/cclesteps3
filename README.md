@@ -7,7 +7,7 @@
 [![Platform](https://img.shields.io/badge/Platform-PlayStation%203-003791?style=for-the-badge&logo=playstation)](https://github.com/Darkz1to)
 [![Title ID](https://img.shields.io/badge/Title%20ID-CCLE00001-8A2BE2?style=for-the-badge)](https://github.com/Darkz1to)
 [![Engine](https://img.shields.io/badge/Built%20with-PSL1GHT%20%26%20SDL-FF1493?style=for-the-badge)](https://github.com/ps3dev/PSL1GHT)
-[![Version](https://img.shields.io/badge/Version-1.0.0-success?style=for-the-badge)](https://github.com/Darkz1to)
+[![Version](https://img.shields.io/badge/Version-1.2.0-success?style=for-the-badge)](https://github.com/Darkz1to)
 
 </div>
 
