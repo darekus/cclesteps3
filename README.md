@@ -49,7 +49,7 @@ Escale os 30 níveis desafiadores da montanha, colete todos os morangos ocultos 
 1. Baixe o arquivo `.pkg` mais recente na aba **[Releases](../../releases)** deste repositório.
 2. Copie o `.pkg` para a raiz de um pendrive formatado em **FAT32** (ou envie via FTP para `/dev_hdd0/packages/`).
 3. No PS3 (com **HEN** ou **CFW** ativado), vá até **Package Manager → Install Package Files**.
-4. Selecione o pacote **`UP0001-CCLE00001_00-0000000000000000.pkg`** e instale.
+4. Selecione o pacote **`celeste-classic-ps3.pkg`** e instale.
 5. Inicie o jogo diretamente pela **XMB**!
 
 ---
