@@ -1,15 +1,14 @@
 {
   "title": "Celeste Classic PS3",
   "title_id": "CCLE00001",
-  "version": "1.2.0",
-  "version_code": 120,
-  "release_date": "2026-12-08",
+  "version": "1.2.01,
+  "version_code": 121,
+  "release_date": "2026-12-09",
   "pkg_name": "celeste-classic-ps3.pkg",
   "pkg_url": "https://github.com/darekus/cclesteps3/releases/latest/download/celeste-classic-ps3.pkg",
   "changelog": [
-    "Conexão direta com o repositório oficial.",
-    "Correções no modo coperativo.",
-    "contador de fps integrado."
+    "Novo visual para o capítulo dois! Agora em HD!",
+    "New look for chapter two! Now in HD!"
   ],
   "mandatory": false
 }
